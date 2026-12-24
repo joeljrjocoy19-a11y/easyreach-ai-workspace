@@ -55,10 +55,12 @@ Open the local address printed by Vite in your terminal.
 - [x] React dashboard prototype added
 - [ ] Insert and verify the exact approved Master Prompts for all five services
 - [ ] Build functional project intake, assignment and progress tracking
-- [ ] Add secure backend integrations for ChatGPT and Claude
+- [x] Add secure backend integration scaffold and AI Studio interface for ChatGPT and Claude
+- [ ] Deploy and configure the API with private provider keys
+- [ ] Add authentication, per-user authorization, audit logging and persistent database storage
 - [ ] Add persistent storage and final QA workflow
 
-**Important:** ChatGPT and Claude API connections are not configured yet. Never put API keys in frontend code or commit them to this public repository. Service Master Prompt files remain placeholders until the approved original prompt text is added.
+**Important:** ChatGPT and Claude integration code is now scaffolded, but live API requests require deploying the separate `server/` service and configuring provider keys as private environment secrets. Never put API keys in frontend code or commit them to this public repository. Service Master Prompt files remain placeholders until the approved original prompt text is added.
 
 ## Project structure
 
