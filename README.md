@@ -1,31 +1,74 @@
 # EasyReach Digital Studio — AI Workspace
 
-Hybrid documentation operating system and AI employee workstation for the five core services:
+> Turning Business Ideas into Structured Professional Solutions.
+
+Welcome to the development repository for the **EasyReach Digital Studio AI Workspace** — a hybrid documentation operating system and AI employee dashboard for managing client projects across five professional services.
+
+## Start here
+
+If you are viewing this repository on GitHub, select the **Code** tab and open the folders below. The source files are organized in the repository; this is not an empty project.
+
+| Folder | What it contains |
+|---|---|
+| [`app/`](./app/) | React + Vite dashboard prototype |
+| [`docs/`](./docs/) | Project architecture, workflow, service scope, intake and QA guidance |
+| [`prompts/`](./prompts/) | Shared AI instructions and integration notes |
+| [`services/`](./services/) | Separate modules for each of the five services |
+
+## Five core services
+
 1. Business Documentation
 2. Customer Experience Materials
 3. Business Operations Manual
 4. Company Profile
 5. Business Plan
 
-## Current milestone
-Repository scaffold and dashboard prototype. AI employees are role definitions and workflow helpers; no live ChatGPT or Claude API calls are configured yet.
+## AI employee team
 
-## Structure
-- `docs/`: operating procedures, scope rules, intake, handoff and QA
-- `prompts/`: universal project instruction and AI integration notes
-- `services/`: five isolated service playbooks and Master Prompt placeholders
-- `app/`: React + Vite workstation prototype
+- **Mika** — Project Manager
+- **Rex** — Researcher
+- **Ari** — Documentation Specialist
+- **Luna** — Editor
+- **Pip** — Designer
+- **Quinn** — QA Inspector
+- **Nova** — Delivery Coordinator
 
-## Run dashboard locally
-Requires Node.js 20+.
+These are currently role definitions and workflow helpers, not autonomous agents.
+
+## Run the dashboard locally
+
+Requirements: Node.js (LTS) and npm.
+
 ```bash
-cd app
+git clone https://github.com/joeljrjocoy19-a11y/easyreach-ai-workspace.git
+cd easyreach-ai-workspace/app
 npm install
 npm run dev
 ```
 
-## Important
-Keep this repository private. Never commit client personal data, confidential files, passwords, API keys, or access tokens. Keep provider API keys on a secure server, never in frontend code. Replace service Master Prompt placeholders with the exact approved prompts before using this system for paid client work.
+Open the local address printed by Vite in your terminal.
 
-## Working principle
-Client-confirmed facts and approved source documents are the source of truth. AI drafts require human review. Client approval is required at defined project gates.
+## Current development status
+
+- [x] Repository structure and shared documentation foundation
+- [x] Five service folders created
+- [x] React dashboard prototype added
+- [ ] Insert and verify the exact approved Master Prompts for all five services
+- [ ] Build functional project intake, assignment and progress tracking
+- [ ] Add secure backend integrations for ChatGPT and Claude
+- [ ] Add persistent storage and final QA workflow
+
+**Important:** ChatGPT and Claude API connections are not configured yet. Never put API keys in frontend code or commit them to this public repository. Service Master Prompt files remain placeholders until the approved original prompt text is added.
+
+## Project structure
+
+```text
+easyreach-ai-workspace/
+├── app/        # Dashboard application
+├── docs/       # Operating rules and project documentation
+├── prompts/    # Shared AI instructions
+└── services/   # Five service-specific modules
+```
+
+---
+Built for the EasyReach Digital Studio workflow.
