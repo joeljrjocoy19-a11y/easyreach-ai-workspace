@@ -6,6 +6,9 @@ The browser dashboard calls this backend:
 - `POST /api/ai/chatgpt`
 - `POST /api/ai/claude`
 - `GET /health`
+- `GET /api/records/:type` (signed-in user only)
+- `PUT /api/records/:type/:id` (signed-in user only)
+- `DELETE /api/records/:type/:id` (signed-in user only)
 
 The backend keeps provider API keys in environment variables and calls the provider SDKs. **Never put API keys in React code, Vite variables, GitHub Pages files, prompts, or committed files.** Vite variables are public in the built website.
 
@@ -27,6 +30,17 @@ GitHub Pages hosts the static dashboard only; it does not run this Node server. 
 - Optional model overrides
 
 Set the frontend's `VITE_API_BASE_URL` to the deployed API origin in the frontend build environment, then rebuild/redeploy the dashboard. Do not set provider API keys as `VITE_*` variables.
+
+## Optional Supabase authentication and cloud records
+
+The backend now includes an authenticated cloud-record API scaffold. It verifies the Supabase access token with Supabase Auth and uses that user's token for database requests, so PostgreSQL Row Level Security (RLS) remains active. The API only accepts the six known workspace record categories.
+
+1. Create a Supabase project and enable the sign-in method(s) you intend to offer.
+2. Run `supabase/schema.sql` in the Supabase SQL Editor.
+3. Set `SUPABASE_URL` and the project's public anon/publishable key as backend environment variables. Do not use the service-role key.
+4. The frontend login/session interface and migration from browser local storage to cloud sync are not implemented yet. Until then, the current dashboard remains browser-local.
+
+The SQL schema isolates records by authenticated user using `auth.uid()` policies. Review and test the policies in a separate test account before storing real client records. Back up data before any migration.
 
 ## Safety and operating limits
 
