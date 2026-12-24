@@ -57,8 +57,10 @@ Open the local address printed by Vite in your terminal.
 - [ ] Build functional project intake, assignment and progress tracking
 - [x] Add secure backend integration scaffold and AI Studio interface for ChatGPT and Claude
 - [ ] Deploy and configure the API with private provider keys
-- [ ] Add authentication, per-user authorization, audit logging and persistent database storage
-- [ ] Add persistent storage and final QA workflow
+- [x] Add server-side Supabase token verification, per-user record API and RLS schema scaffold
+- [ ] Add frontend sign-in/session interface and connect browser records to cloud sync
+- [ ] Add audit logging, account recovery, deployment hardening and migration tools
+- [ ] Complete persistent cloud storage integration and final QA workflow
 
 **Important:** ChatGPT and Claude integration code is now scaffolded, but live API requests require deploying the separate `server/` service and configuring provider keys as private environment secrets. Never put API keys in frontend code or commit them to this public repository. Service Master Prompt files remain placeholders until the approved original prompt text is added.
 
@@ -67,6 +69,7 @@ Open the local address printed by Vite in your terminal.
 ```text
 easyreach-ai-workspace/
 ├── app/        # Dashboard application
+├── server/     # Secure API and Supabase schema scaffold
 ├── docs/       # Operating rules and project documentation
 ├── prompts/    # Shared AI instructions
 └── services/   # Five service-specific modules
