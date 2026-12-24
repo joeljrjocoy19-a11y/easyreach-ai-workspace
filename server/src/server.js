@@ -12,7 +12,7 @@ const port=Number(process.env.PORT||8787);
 const allowedOrigins=(process.env.ALLOWED_ORIGINS||'http://localhost:5173').split(',').map(x=>x.trim()).filter(Boolean);
 app.disable('x-powered-by');
 app.use(helmet());
-app.use(cors({origin(origin,callback){if(!origin||allowedOrigins.includes(origin))return callback(null,true);return callback(new Error('Origin not allowed'));},methods:['GET','POST'],allowedHeaders:['Content-Type']}));
+app.use(cors({origin(origin,callback){if(!origin||allowedOrigins.includes(origin))return callback(null,true);return callback(new Error('Origin not allowed'));},methods:['GET','POST','PUT','DELETE','OPTIONS'],allowedHeaders:['Content-Type','Authorization']}));
 app.use(express.json({limit:'32kb'}));
 app.use('/api/',rateLimit({windowMs:60_000,limit:20,standardHeaders:'draft-8',legacyHeaders:false}));
 
