@@ -7,3 +7,12 @@ dist/
 *.log
 client-data/
 private-client-files/
+
+# Local secrets and generated files
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+coverage/
+.DS_Store
