@@ -1,0 +1,29 @@
+Section,Field,Required,Input Type,Analysis Rule
+Client Profile,Client / Business Name,Yes,Text,Record exact client-provided name
+Client Profile,Contact Person,Yes,Text,Record contact person
+Client Profile,Email Address,Yes,Email,Validate format; do not infer
+Client Profile,Country / Market,Yes,Text,Record target geography
+Client Profile,Website / Social Links,No,URL,Record supplied links only
+Project Overview,Requested Project Title,Yes,Text,Preserve client wording
+Project Overview,Project Purpose,Yes,Long text,Identify primary business objective
+Project Overview,Target Audience,Yes,Long text,Clarify audience and end users
+Project Overview,Desired Outcome,Yes,Long text,Identify measurable or practical outcome
+Service Classification,Requested Service,Yes,Dropdown,Map to one of five core services or additional service
+Service Classification,Primary Service,Yes,Dropdown,Select one primary service
+Service Classification,Secondary Deliverables,No,Long text,Flag deliverables belonging to other service categories
+Scope,Requested Deliverables,Yes,Long text,Create explicit deliverable list
+Scope,Excluded Work / Boundaries,No,Long text,Record exclusions and out-of-scope items
+Scope,Page / Word / Slide Requirements,No,Text,Record requested length and format
+Content,Existing Business Information,No,Long text,Separate verified facts from assumptions
+Content,Supporting Files / References,No,URL or file list,Inventory supplied materials
+Content,Missing Information,No,Long text,Generate follow-up questions
+Content,Conflicting Information,No,Long text,Flag contradictions for client resolution
+Design,Preferred Style,No,Text,Record visual direction
+Design,Brand Colors / Fonts,No,Text,Record only supplied brand specifications
+Design,Images / Visual Assets,No,File list,Do not generate final design before reference stage
+Project Controls,Target Deadline,Yes,Date,Confirm feasibility before proposal
+Project Controls,Budget / Package,No,Currency or text,Do not assume pricing
+Project Controls,Revision Allowance,Yes,Number,Define in proposal
+Project Controls,Approval Contact,Yes,Text,Identify who can approve stages
+Project Controls,Approval Status,Yes,Dropdown,Pending / Approved / Changes Requested
+Project Controls,Notes,No,Long text,Keep dated decision log
