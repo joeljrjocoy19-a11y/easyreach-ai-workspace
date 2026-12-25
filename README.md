@@ -77,3 +77,6 @@ easyreach-ai-workspace/
 
 ---
 Built for the EasyReach Digital Studio workflow.
+## Freelance Client-to-Document Workstation
+
+A new gated workflow module is available at [`docs/freelance-workstation/`](./docs/freelance-workstation/). It includes a Google Sheets-importable client intake field template, an approval tracker, and the Master Prompt Services workflow for separate Project Proposal, Table of Contents, Manuscript Draft, and Page-by-Page Design Guide Word deliverables. Each stage is locked until explicit approval; after the design guide is approved, the workflow pauses for user-provided images and references.
